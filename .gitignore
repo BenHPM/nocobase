@@ -76,5 +76,8 @@ openspec/
 .vibe
 .windsurf
 .zencoder
-/skills
+# 例外：本项目自有的工程化技能（harness 无关，随仓库版本化）
+# 先忽略 skills/ 下全部内容，再只放行本项目技能子目录
+/skills/*
+!/skills/nocobase-prod-ops/
 /skills-lock.json
